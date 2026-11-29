@@ -1,37 +1,46 @@
-# Gemini 4 Neon for T3 Code
+# Neon for T3 Code
 
-A true neon-gas orange theme for [T3 Code](https://github.com/pingdotgg/t3code) (web & desktop), inspired by the warm incandescent glow of a real glass neon tube against a dark smoked-umber wall.
-
-## Highlights
-
-- **True neon-gas palette:** Smoked obsidian-umber canvas (`#0b0705`) lit by incandescent neon orange (`#ff6a1a`), ember falloff, and cream-hot (`#ffe7c4`) highlights.
-- **Glowing composer bar:** Always-on layered neon-tube glow on the prompt bar that gently hums/pulses when focused (`opacity`-only GPU-composited animation, respecting `prefers-reduced-motion`).
-- **Dual-mode ready:** Includes a warm alabaster `variants.light` (`#fdf8f3`) with burnt-orange (`#d94b0c`) accents.
-- **Release-safe CSS:** Targets only T3 Code's documented stable `data-*` selectors and semantic color roles.
+A neon-gas orange theme for [T3 Code](https://github.com/pingdotgg/t3code) (web & desktop), inspired by the warm incandescent glow of a real glass neon tube against a dark smoked-umber wall.
 
 ## Install
 
-### Option 1: Publish as an environment theme (recommended)
+### Option 1: One-line CLI install (recommended)
+
+**macOS / Linux:**
 
 ```bash
-mkdir -p ~/.t3/userdata/themes
-curl -fsSL https://raw.githubusercontent.com/itsthecsguy/t3code-neon-theme/main/gemini-4-neon.json \
-  -o ~/.t3/userdata/themes/gemini-4-neon.json
-t3 theme set gemini-4-neon
+curl -fsSL https://raw.githubusercontent.com/itsthecsguy/t3code-neon-theme/main/neon.json -o /tmp/neon.json && t3 theme set /tmp/neon.json && rm -f /tmp/neon.json
 ```
 
-### Option 2: Import in the T3 Code UI
+**Windows (PowerShell):**
 
-1. Download [`gemini-4-neon.json`](./gemini-4-neon.json).
-2. Open **Settings → Appearance → Import theme** in T3 Code and select the file.
+```powershell
+irm https://raw.githubusercontent.com/itsthecsguy/t3code-neon-theme/main/neon.json -OutFile "$env:TEMP\neon.json"; t3 theme set "$env:TEMP\neon.json"; rm "$env:TEMP\neon.json"
+```
 
-### Switch back / uninstall
+`t3 theme set` publishes the theme to your T3 Code themes directory and switches to it immediately.
 
-Press **Cmd+Option+A** (macOS) or **Ctrl+Alt+A** (Linux/Windows) to pick another theme, or run:
+> **Cloned this repo?** Run `t3 theme set ./neon.json` from the repo root.
+
+### Option 2: Import in the T3 Code UI (no terminal)
+
+1. Download [`neon.json`](https://raw.githubusercontent.com/itsthecsguy/t3code-neon-theme/main/neon.json) (right-click → **Save Link As…**).
+2. In T3 Code, open **Settings → Appearance → Import theme** and select the file.
+
+### Switch back or uninstall
+
+Use the theme switcher shortcut — **Cmd+Option+A** (macOS) or **Ctrl+Alt+A** (Linux/Windows) — or restore the default theme via CLI:
 
 ```bash
 t3 theme set t3-code
 ```
+
+## Highlights
+
+- **True neon-gas palette:** Smoked obsidian-umber canvas (`#0b0705`) lit by incandescent neon orange (`#ff6a1a`), ember falloff, and cream-hot (`#ffe7c4`) highlights.
+- **Glowing composer bar:** Layered neon-tube glow on the prompt bar with a subtle focus hum (`opacity`-only GPU-composited animation that respects `prefers-reduced-motion`).
+- **Light & dark modes:** Ships with a warm alabaster light variant (`#fdf8f3`) and burnt-orange (`#d94b0c`) accents.
+- **Release-safe styling:** Uses only T3 Code's documented semantic color roles and stable `data-*` selectors.
 
 ## Palette
 
